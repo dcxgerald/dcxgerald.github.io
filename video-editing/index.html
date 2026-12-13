@@ -9,46 +9,18 @@
   <meta property="og:description" content="Short-form edits, before-and-after spec ads and reels.">
   <meta property="og:url" content="https://dcxgerald.github.io/portfolio/video-editing/">
   <meta property="og:image" content="https://dcxgerald.github.io/portfolio/og-image.png">
+  <meta name="theme-color" content="#0A0A0A">
   <link rel="canonical" href="https://dcxgerald.github.io/portfolio/video-editing/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0A0A'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C99A4B'%3EGR%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root { --bg:#0A0A0A; --line:#2A2A2A; --ink:#F0EDE8; --soft:#C8C4BE; --accent:#C99A4B; color-scheme:dark; }
-    :root[data-theme="light"] { --bg:#F6F3EE; --line:#DDD7CD; --ink:#1A1A1A; --soft:#4A4642; --accent:#7A5518; color-scheme:light; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--soft); font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif; }
-    .wrap { max-width:1120px; margin:0 auto; padding:0 20px 72px; }
-    a { color:var(--soft); text-decoration:none; } a:hover { color:var(--accent); }
-    a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-    h1 { margin:48px 0 6px; font:700 46px/1.1 'Cormorant Garamond',Georgia,serif; color:var(--ink); }
-    h2 { margin:52px 0 4px; font:700 28px/1.2 'Cormorant Garamond',Georgia,serif; color:var(--ink); }
-    p { margin:0 0 18px; max-width:65ch; }
-    .grid { display:grid; gap:20px; align-items:start; }
-    .g3 { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:820px; } .g4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
-    .g2 { grid-template-columns:repeat(2,minmax(0,1fr)); } .full { grid-column:1/-1; }
-    figure { margin:0; } figcaption { margin-top:8px; font-size:14px; }
-    img, video { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:8px; background:#000; }
-    video { aspect-ratio:9/16; }
-    ul { margin:0; padding:0; list-style:none; } li { padding:10px 0; border-bottom:1px solid var(--line); }
-    @media (max-width:640px) { .g3,.g2 { grid-template-columns:1fr; } .g4 { grid-template-columns:1fr 1fr; gap:12px; } h1 { font-size:36px; } }
-    header { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--line); }
-    .nav-inner { max-width:1140px; margin:0 auto; padding:0 28px; height:74px; display:flex; align-items:center; justify-content:space-between; }
-    .nav-links { display:flex; gap:20px; width:33%; margin:0; padding:0; list-style:none; } .nav-links.right { justify-content:flex-end; }
-    .nav-links li { padding:0; border:0; }
-    .nav-links a, .nav-theme { font:600 12.5px/1.6 'Plus Jakarta Sans',system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); white-space:nowrap; }
-    .nav-links a { padding:10px 2px; } .nav-links a:hover, .nav-theme:hover { color:var(--ink); } .nav-links a[aria-current] { color:var(--accent); }
-    .nav-theme { background:none; border:0; padding:0 2px; cursor:pointer; } .nav-theme:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-    .nav-theme::before { content:"☀ Light"; } :root[data-theme="light"] .nav-theme::before { content:"☾ Dark"; }
-    .brand-mark { width:34%; text-align:center; font:700 26px/1.6 'Cormorant Garamond',Georgia,serif; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); }
-    @media (max-width:1100px) { .nav-wide { display:none; } }
-    @media (max-width:900px) { .nav-inner { flex-wrap:wrap; justify-content:center; height:auto; padding:10px 20px 4px; column-gap:6px; } .brand-mark { width:100%; order:-1; font-size:22px; } .nav-links { display:contents; } .nav-links a, .nav-theme { display:inline-block; font-size:11.5px; letter-spacing:.08em; padding:10px 7px; } }
-    @media (max-width:420px) { .nav-inner { position:relative; column-gap:0; } .nav-links a { font-size:11px; letter-spacing:.04em; } .nav-links li:has(.nav-theme) { position:absolute; right:14px; top:4px; } .nav-theme { min-width:40px; min-height:40px; padding:8px; } .nav-theme::before { content:"☀"; font-size:15px; letter-spacing:0; } :root[data-theme="light"] .nav-theme::before { content:"☾"; } }
-  </style>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>(function(){ if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) document.documentElement.classList.add('js-motion'); })();</script>
   <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'dark')}catch(e){}</script>
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header>
     <nav class="nav-inner">
       <ul class="nav-links left">
@@ -66,17 +38,22 @@
   </header>
   <div class="wrap">
     <main>
-      <h1>Video Editing</h1>
-      <p>Short-form edits, before-and-after spec ads and reels.</p>
-      <h2>Short-form edits</h2>
-      <p>Edits I made for TikTok, recut to 40 seconds.</p>
+      <div class="hero hero--compact">
+      <div class="hero-aura" aria-hidden="true"><span></span><span></span><span></span></div>
+      <a class="crumb" href="../creative/">← Creative overview</a>
+      <span class="eyebrow">Video editing</span>
+      <h1>Video <em>Editing</em></h1>
+      <p class="lead">Short-form edits, before-and-after spec ads and reels.</p>
+      </div>
+      <div class="sec-head"><span class="eyebrow">01 / Short-form</span><h2 id="short-form">Short-form edits <span class="count">3</span></h2></div>
+      <p class="sec-intro">Edits I made for TikTok, recut to 40 seconds.</p>
       <div class="grid g3">
         <figure><video controls preload="none" playsinline poster="../videos/posters/mw4-edit.jpg" aria-label="MW4 trailer · 20s → 40s hype edit, AI voiceover"><source src="../videos/mw4-edit.mp4" type="video/mp4"></video><figcaption>MW4 trailer · 20s → 40s hype edit, AI voiceover</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/albums-edit.jpg" aria-label="Music explainer · 78s → 40s story cut"><source src="../videos/albums-edit.mp4" type="video/mp4"></video><figcaption>Music explainer · 78s → 40s story cut</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/meme-edit.jpg" aria-label="Meme edit · 36s → 40s"><source src="../videos/meme-edit.mp4" type="video/mp4"></video><figcaption>Meme edit · 36s → 40s</figcaption></figure>
       </div>
-      <h2>Team edits</h2>
-      <p>Short-form videos from team work with Gian Angel. Credit is shared; the footage belongs to its respective owners.</p>
+      <div class="sec-head"><span class="eyebrow">02 / Team</span><h2 id="team">Team edits <span class="count">16</span></h2></div>
+      <p class="sec-intro">Short-form videos from team work with Gian Angel. Credit is shared; the footage belongs to its respective owners.</p>
       <div class="grid g4">
         <figure><video controls preload="none" playsinline poster="../videos/posters/team-01.jpg" aria-label="Sales call close · podcast clip"><source src="../videos/team-01.mp4" type="video/mp4"></video><figcaption>Sales call close · podcast clip</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/team-02.jpg" aria-label="Content strategy · talking head"><source src="../videos/team-02.mp4" type="video/mp4"></video><figcaption>Content strategy · talking head</figcaption></figure>
@@ -95,28 +72,40 @@
         <figure><video controls preload="none" playsinline poster="../videos/posters/team-15.jpg" aria-label="The secret behind real productivity · motivational"><source src="../videos/team-15.mp4" type="video/mp4"></video><figcaption>The secret behind real productivity · motivational</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/team-16.jpg" aria-label="Investing · Dutch-language finance"><source src="../videos/team-16.mp4" type="video/mp4"></video><figcaption>Investing · Dutch-language finance</figcaption></figure>
       </div>
-      <h2>Before and after: spec ads</h2>
-      <p>The original footage next to my AI-assisted edit.</p>
+      <div class="sec-head"><span class="eyebrow">03 / Spec ads</span><h2 id="spec-ads">Before and after: spec ads <span class="count">4</span></h2></div>
+      <p class="sec-intro">The original footage next to my AI-assisted edit.</p>
       <div class="grid g4">
         <figure><video controls preload="none" playsinline poster="../videos/posters/ponds-before.jpg" aria-label="Ponds · original"><source src="../videos/comparison-before.mp4" type="video/mp4"></video><figcaption>Ponds · original</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/ponds-after.jpg" aria-label="Ponds · my edit"><source src="../videos/comparison-after.mp4" type="video/mp4"></video><figcaption>Ponds · my edit</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/natures-before.jpg" aria-label="Nature's Craft · original"><source src="../videos/natures-before.mp4" type="video/mp4"></video><figcaption>Nature's Craft · original</figcaption></figure>
         <figure><video controls preload="none" playsinline poster="../videos/posters/natures-after.jpg" aria-label="Nature's Craft · my edit"><source src="../videos/natures-after.mp4" type="video/mp4"></video><figcaption>Nature's Craft · my edit</figcaption></figure>
       </div>
-      <h2>Reels on Facebook</h2>
-      <ul>
-        <li><a href="https://www.facebook.com/reel/1439412988378396" target="_blank" rel="noopener">The Assumptionist Choir: Rehearsal Dynamics ↗</a></li>
-        <li><a href="https://www.facebook.com/reel/943539251748337" target="_blank" rel="noopener">The Assumptionist Choir: Choral Performance ↗</a></li>
-        <li><a href="https://www.facebook.com/reel/1119203340439293" target="_blank" rel="noopener">The Assumptionist Choir: Event Showcase ↗</a></li>
-        <li><a href="https://www.facebook.com/reel/9722835071153056/" target="_blank" rel="noopener">Music Matrix Event Solutions: Seamless Event Setup (client reel) ↗</a></li>
+      <div class="sec-head"><span class="eyebrow">04 / Facebook</span><h2 id="reels">Reels on Facebook <span class="count">4</span></h2></div>
+      <p class="sec-intro">Reels on Facebook. Each link opens in a new tab.</p>
+      <ul class="link-cards">
+        <li><a href="https://www.facebook.com/reel/1439412988378396" target="_blank" rel="noopener"><span>The Assumptionist Choir<small>Rehearsal Dynamics</small></span></a></li>
+        <li><a href="https://www.facebook.com/reel/943539251748337" target="_blank" rel="noopener"><span>The Assumptionist Choir<small>Choral Performance</small></span></a></li>
+        <li><a href="https://www.facebook.com/reel/1119203340439293" target="_blank" rel="noopener"><span>The Assumptionist Choir<small>Event Showcase</small></span></a></li>
+        <li><a href="https://www.facebook.com/reel/9722835071153056/" target="_blank" rel="noopener"><span>Music Matrix Event Solutions<small>Seamless Event Setup · client reel</small></span></a></li>
       </ul>
+      <section class="contact cta-band" id="contact">
+        <span class="eyebrow">Direct contact</span>
+        <h2 style="margin-top:10px">Let's work together</h2>
+        <p>Need reels, short-form edits or social graphics? Send me a message.</p>
+        <div class="chips">
+          <a class="chip" href="mailto:contactgeralddelacruz@gmail.com">contactgeralddelacruz@gmail.com</a>
+          <a class="chip" href="https://linkedin.com/in/contactgeralddelacruz" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="chip" href="https://www.onlinejobs.ph/jobseekers/info/3981136" target="_blank" rel="noopener">OnlineJobs.ph ↗</a>
+          <a class="chip" href="https://drive.google.com/file/d/15DM7NozsCuq-GlRcYls1RUIpKi7C26-a/view?usp=sharing" target="_blank" rel="noopener">Resume (Google Drive) ↗</a>
+        </div>
+        <p class="small">Based in Manila, Philippines (PHT, UTC+8). I also build e-commerce automation: <a href="../" style="color:var(--accent)">see that portfolio →</a></p>
+      </section>
     </main>
   </div>
-  <script>
-    (function(){
-      var r=document.documentElement, b=document.getElementById('theme');
-      b.addEventListener('click',function(){ var t=r.getAttribute('data-theme')==='light'?'dark':'light'; r.setAttribute('data-theme',t); try{localStorage.setItem('theme',t)}catch(e){} });
-    })();
-  </script>
+  <footer class="site-foot">&copy; 2026 Gerald Roi &middot; Video editing &amp; graphic design &middot; <a href="../">E-commerce &amp; automation portfolio &rarr;</a></footer>
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+  <script src="../assets/site.js"></script>
 </body>
 </html>
