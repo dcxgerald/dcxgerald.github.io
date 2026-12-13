@@ -1560,6 +1560,24 @@
       *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
       .js-motion [data-reveal], .js-motion .hero .container > * { opacity: 1 !important; transform: none !important; filter: none !important; }
     }
+    /* Case-study screenshots (captured from the interactive demos) */
+    .case-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 4px 0 22px; align-items: start; }
+    .case-shots--single { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+    .case-shots:not(.case-shots--single) img { aspect-ratio: 1400 / 915; object-fit: cover; object-position: top; }
+    .case-shot { margin: 0; min-width: 0; }
+    .case-shot a { position: relative; display: block; overflow: hidden; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: #0A0A0A; transition: border-color .3s ease, box-shadow .45s var(--ease-out), transform .45s var(--ease-out); }
+    .case-shot img { display: block; width: 100%; height: auto; transition: transform .8s var(--ease-out); }
+    .case-shot a:hover { border-color: var(--accent-bronze); transform: translateY(-3px); box-shadow: 0 18px 40px -18px rgba(0,0,0,.7), 0 0 0 1px color-mix(in srgb, var(--accent-bronze) 25%, transparent); }
+    .case-shot a:hover img { transform: scale(1.025); }
+    .case-shot a:focus-visible { outline: 2px solid var(--accent-bronze); outline-offset: 3px; }
+    .case-shot-cta { position: absolute; right: 12px; bottom: 12px; padding: 7px 14px; border-radius: var(--radius-pill); background: var(--accent-bronze); color: #0A0A0A; font-size: 12.5px; font-weight: 700;
+      opacity: 0; transform: translateY(8px); transition: opacity .35s ease, transform .45s var(--ease-out); }
+    .case-shot a:hover .case-shot-cta, .case-shot a:focus-visible .case-shot-cta { opacity: 1; transform: none; }
+    .case-shot figcaption { margin-top: 8px; font-size: 12.5px; color: var(--ink-muted); }
+    .case-shot figcaption strong { color: var(--ink-secondary); font-weight: 600; }
+    @media (hover: none) { .case-shot-cta { opacity: 1; transform: none; } }
+    @media (max-width: 640px) { .case-shots { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+
     /* Profile headshot: bronze ring that slowly turns, soft halo behind */
     .profile-photo { position: relative; width: 136px; height: 136px; margin: 4px auto 6px; border-radius: 50%; padding: 3px; isolation: isolate;
       background: conic-gradient(from var(--ring-angle, 0deg), var(--accent-bronze), transparent 30%, var(--accent-bronze-dark) 55%, transparent 80%, var(--accent-bronze)); }
@@ -1821,6 +1839,28 @@
               <div><h4>What I built</h4><p>Two browser extensions. One switches brand and country, reads each page, skips anything already reported, and drafts the Brand Manager emails and team tracker. The other opens each product, records its rank, flags any change since the last check, and builds the report. It pauses if a verification page appears.</p></div>
               <div class="result"><h4>Result</h4><p>The routine now takes about 30 minutes, including a person reviewing everything before it's sent. A log of past reports stops the same issue being sent twice.</p></div>
             </div>
+            <div class="case-shots">
+              <figure class="case-shot">
+                <a href="account-health-demo/" aria-label="Account Health Monitor: open the interactive demo">
+                  <picture>
+                    <source srcset="images/cases/account-health.webp" type="image/webp">
+                    <img src="images/cases/account-health.jpg" width="1400" height="915" loading="lazy" decoding="async" alt="Account Health Monitor demo after a run: a brand-by-marketplace checklist with two brands at risk, four email drafts ready for review, and the extension panel showing 6 of 6 brands checked">
+                  </picture>
+                  <span class="case-shot-cta">Open demo →</span>
+                </a>
+                <figcaption><strong>Account Health Monitor</strong> · finished run, sample data</figcaption>
+              </figure>
+              <figure class="case-shot">
+                <a href="bsr-demo/" aria-label="BSR Monitoring: open the interactive demo">
+                  <picture>
+                    <source srcset="images/cases/bsr.webp" type="image/webp">
+                    <img src="images/cases/bsr.jpg" width="1400" height="1030" loading="lazy" decoding="async" alt="BSR Monitoring demo after a run: a team report table showing which products still hold the #1 Best Seller badge, and the side panel showing 7 at #1, 3 not, 3 changed">
+                  </picture>
+                  <span class="case-shot-cta">Open demo →</span>
+                </a>
+                <figcaption><strong>BSR Monitoring</strong> · finished run, sample data</figcaption>
+              </figure>
+            </div>
             <div class="tags-row">
               <span class="code-tag">Browser Extension</span>
               <span class="code-tag">JavaScript</span>
@@ -1848,6 +1888,18 @@
               <div><h4>Problem</h4><p>To claim money back for lost inbound FBA shipments, each claim needed the Bill of Lading PDF opened, the shipment ID matched, proof uploaded to Reimbursement Genie and UPS proof printed, all by hand.</p></div>
               <div><h4>What I built</h4><p>A Chrome extension that reads the local BOL PDFs, matches shipment IDs, uploads the proof to Reimbursement Genie and triggers the UPS proof printing.</p></div>
               <div class="result"><h4>Result</h4><p>No more typing shipment details into each claim. I shipped 84 versions in 3 weeks as the workflow was refined.</p></div>
+            </div>
+            <div class="case-shots case-shots--single">
+              <figure class="case-shot">
+                <a href="rgenie-demo/" aria-label="RGenie Assistant: open the interactive demo">
+                  <picture>
+                    <source srcset="images/cases/rgenie.webp" type="image/webp">
+                    <img src="images/cases/rgenie.jpg" width="1400" height="918" loading="lazy" decoding="async" alt="RGenie Assistant demo after a run: six lost-shipment claims, five with proof uploaded and one flagged for manual review, BOL files matched and five UPS proofs sent to the printer">
+                  </picture>
+                  <span class="case-shot-cta">Open demo →</span>
+                </a>
+                <figcaption><strong>RGenie Assistant</strong> · finished run, sample data</figcaption>
+              </figure>
             </div>
             <div class="tags-row">
               <span class="code-tag">Chrome MV3</span>
