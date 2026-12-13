@@ -101,6 +101,37 @@
     }, { passive: true });
   }
 
+  // Phones: fold long card details behind a "Read more" button.
+  // Built by script, so without JS (or on wider screens) everything stays visible.
+  var moreRules = [
+    { scope: '.works-grid > .work-item', hide: '.case-steps > div:not(.result), .work-desc, .tags-row, .case-shots:not(.case-shots--single) > .case-shot + .case-shot', label: 'Read more' },
+    { scope: '.cert-card', hide: '.cert-text > .about-p, .dmadv, .belt-list div span', label: 'Details and how I apply DFSS' }
+  ];
+  var moreId = 0;
+  moreRules.forEach(function (rule) {
+    document.querySelectorAll(rule.scope).forEach(function (card) {
+      var parts = card.querySelectorAll(rule.hide);
+      if (!parts.length) return;
+      var ids = [];
+      parts.forEach(function (el) { el.classList.add('more-part'); if (!el.id) el.id = 'more-' + (++moreId); ids.push(el.id); });
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'more-toggle';
+      btn.setAttribute('aria-controls', ids.join(' '));
+      btn.setAttribute('aria-expanded', 'false');
+      btn.innerHTML = '<span>' + rule.label + '</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+      btn.addEventListener('click', function () {
+        var open = card.classList.toggle('more-open');
+        btn.setAttribute('aria-expanded', open);
+        btn.firstChild.textContent = open ? 'Show less' : rule.label;
+        if (!open) { var r = card.getBoundingClientRect(); if (r.top < 0) window.scrollBy({ top: r.top - 90, behavior: motion ? 'smooth' : 'auto' }); }
+      });
+      var footer = card.querySelector('.work-footer-links');
+      if (footer) footer.parentNode.insertBefore(btn, footer); else card.appendChild(btn);
+      card.classList.add('has-more');
+    });
+  });
+
   // Count up plain numbers: "97%", "3×", "13K+", "266K+", "20+"
   if (motion) {
     var numIo = new IntersectionObserver(function (entries) {

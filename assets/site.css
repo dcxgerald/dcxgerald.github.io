@@ -204,3 +204,9 @@ figcaption { color:var(--soft); transition:color .3s ease; } figure:hover figcap
 
 /* Phones: vertical videos two per row instead of one huge one */
 @media (max-width:640px) { .grid.g3:has(> figure > video) { grid-template-columns:1fr 1fr; gap:12px; } }
+
+/* Phones: 12px minimum for labels and captions */
+@media (max-width:640px) {
+  .eyebrow, .count, .g5 figcaption { font-size:12px; }
+}
+@media (max-width:420px) { .nav-links a { font-size:12px; letter-spacing:.02em; padding-left:5px; padding-right:5px; } }
