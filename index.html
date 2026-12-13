@@ -953,19 +953,19 @@
         grid-template-columns: 1fr;
       }
       .hero-h1 {
-        font-size: clamp(36px, 10vw, 56px) !important;
+        font-size: clamp(36px, 10vw, 56px);
       }
       .hero-tagline {
-        font-size: clamp(13px, 4vw, 16px) !important;
+        font-size: clamp(13px, 4vw, 16px);
       }
       .hero-description {
-        font-size: clamp(14px, 3.5vw, 16px) !important;
+        font-size: clamp(14px, 3.5vw, 16px);
       }
       .proof-item {
-        padding: 12px 8px !important;
+        padding: 12px 8px;
       }
       .proof-item strong {
-        font-size: clamp(20px, 6vw, 28px) !important;
+        font-size: clamp(20px, 6vw, 28px);
       }
       .video-box {
         aspect-ratio: 9 / 16;
@@ -975,19 +975,19 @@
         padding: 8px 6px;
       }
       .reel-tag {
-        font-size: 11px !important;
+        font-size: 11px;
       }
       .reel-name {
-        font-size: 12px !important;
+        font-size: 12px;
       }
       .work-item {
-        padding: 20px !important;
+        padding: 20px;
       }
       .work-title {
-        font-size: clamp(18px, 5vw, 22px) !important;
+        font-size: clamp(18px, 5vw, 22px);
       }
       .container {
-        padding: 0 16px !important;
+        padding: 0 16px;
       }
       section {
         padding: 48px 0 !important;
@@ -996,67 +996,67 @@
     /* ---- Phone polish ---- */
     @media (max-width: 640px) {
       .hero { padding-top: 40px !important; padding-bottom: 36px !important; }
-      .status-badge { font-size: 11px !important; text-align: center; line-height: 1.5; }
+      .status-badge { font-size: 11px; text-align: center; line-height: 1.5; }
 
       /* stats: tidy 2x2 grid instead of a tall stack */
       .hero-proof-strip {
-        display: grid !important;
+        display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 10px !important;
+        gap: 10px;
       }
       .proof-item {
         flex-direction: column;
         justify-content: center;
         text-align: center;
-        gap: 2px !important;
-        padding: 14px 8px !important;
-        border-radius: 14px !important;
-        font-size: 11.5px !important;
+        gap: 2px;
+        padding: 14px 8px;
+        border-radius: 14px;
+        font-size: 11.5px;
         line-height: 1.35;
       }
 
-      .section-header { margin-bottom: 28px !important; }
-      .section-title { font-size: clamp(26px, 8vw, 32px) !important; }
+      .section-header { margin-bottom: 28px; }
+      .section-title { font-size: clamp(26px, 8vw, 32px); }
 
       /* filter tabs: one swipeable row */
       .filter-bar {
-        flex-wrap: nowrap !important;
-        justify-content: flex-start !important;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
         overflow-x: auto;
         gap: 8px;
-        margin: 0 -16px 28px !important;
+        margin: 0 -16px 28px;
         padding: 2px 16px 8px;
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
       }
       .filter-bar::-webkit-scrollbar { display: none; }
-      .filter-pill { white-space: nowrap; flex: 0 0 auto; padding: 8px 16px !important; }
+      .filter-pill { white-space: nowrap; flex: 0 0 auto; padding: 8px 16px; }
 
-      .work-item { padding: 20px 16px !important; }
+      .work-item { padding: 20px 16px; }
       .work-top-row { flex-wrap: wrap; gap: 8px; }
-      .impact-callout { padding: 12px 14px !important; }
+      .impact-callout { padding: 12px 14px; }
 
       /* reels: 3 FB links as a row, videos 2x2 below */
-      .reels-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
+      .reels-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
       .reel-box:nth-child(3) { grid-column: span 2; }
-      .reel-box { padding: 12px 8px !important; }
-      .reel-tag { font-size: 11px !important; }
-      .reel-name { font-size: 12.5px !important; line-height: 1.3; }
-      .reel-action { font-size: 11px !important; }
-      .video-overlay { padding: 24px 8px 8px !important; }
-      .video-overlay .reel-name { font-size: 11.5px !important; }
+      .reel-box { padding: 12px 8px; }
+      .reel-tag { font-size: 11px; }
+      .reel-name { font-size: 12.5px; line-height: 1.3; }
+      .reel-action { font-size: 11px; }
+      .video-overlay { padding: 24px 8px 8px; }
+      .video-overlay .reel-name { font-size: 11.5px; }
 
-      .tags-row { gap: 6px !important; }
-      .profile-card { padding: 24px 18px !important; }
+      .tags-row { gap: 6px; }
+      .profile-card { padding: 24px 18px; }
 
-      .contact-card { padding: 36px 20px !important; }
-      .contact-grid { grid-template-columns: 1fr !important; gap: 10px !important; }
+      .contact-card { padding: 36px 20px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 10px; }
       .contact-grid > * { grid-column: 1 / -1 !important; }
-      .contact-headline { font-size: clamp(30px, 9vw, 38px) !important; }
-      .contact-lead { font-size: 14.5px !important; margin-bottom: 24px !important; }
-      .contact-action-btn { padding: 14px 12px !important; font-size: 13px !important; word-break: break-word; text-align: center; }
+      .contact-headline { font-size: clamp(30px, 9vw, 38px); }
+      .contact-lead { font-size: 14.5px; margin-bottom: 24px; }
+      .contact-action-btn { padding: 14px 12px; font-size: 13px; word-break: break-word; text-align: center; }
 
-      .modal-window { width: calc(100vw - 24px) !important; max-height: 88vh; padding: 24px 18px !important; }
+      .modal-window { width: calc(100vw - 24px); max-height: 88vh; padding: 24px 18px; }
     }
 
     .title-link { margin: 4px 0 14px; }
@@ -1070,7 +1070,7 @@
     .compare-label.after { border-color: rgba(255,255,255,.7); background: rgba(255,255,255,.1); }
     .tiktok-grid { grid-template-columns: repeat(3, 1fr); }
     @media (max-width: 640px) {
-      .tiktok-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .tiktok-grid { grid-template-columns: repeat(2, 1fr); }
       .compare-grid { gap: 10px; }
       .sub-heading { margin-top: 26px; }
     }
@@ -1204,9 +1204,9 @@
     .nav-links .nav-theme:focus-visible { outline: 2px solid var(--accent-bronze); outline-offset: 2px; border-radius: 4px; }
 
     @media (max-width: 640px) {
-      .tiktok-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; }
-      .filter-bar { flex-wrap: wrap !important; justify-content: center !important; overflow-x: visible; margin: 0 0 28px !important; padding: 0; }
-      .filter-pill { padding: 7px 13px !important; font-size: 11.5px; }
+      .tiktok-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .filter-bar { flex-wrap: wrap; justify-content: center; overflow-x: visible; margin: 0 0 28px; padding: 0; }
+      .filter-pill { padding: 7px 13px; font-size: 11.5px; }
       .nav-links .nav-theme { font-size: 11px; letter-spacing: 0.1em; }
     }
 
@@ -1256,7 +1256,7 @@
     @media (max-width: 600px) { .design-grid { grid-template-columns: 1fr; } }
     .tiktok-grid figcaption { font-size: 12.5px; line-height: 1.35; color: var(--ink-secondary); }
     @media (max-width: 600px) { .tiktok-grid figcaption { font-size: 11px; } }
-    .client-reel { grid-template-columns: minmax(0, 260px) !important; }
+    .client-reel { grid-template-columns: minmax(0, 260px); }
     .client-reel .reel-box:nth-child(3) { grid-column: auto; }
     /* Profile card: Loom intro video */
     .profile-video { display: flex; flex-direction: column; gap: 8px; }
